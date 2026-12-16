@@ -1,0 +1,11 @@
+# Malformed: several problems at once, to show the full error report.
+SIZE
+5
+GIVENS
+1,1,x
+6,2,1
+2,2,4
+2,2,5
+INEQUALITIES
+1,1,=,1,2
+1,1,<,2,2

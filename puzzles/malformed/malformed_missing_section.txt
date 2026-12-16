@@ -1,0 +1,6 @@
+# Malformed: the GIVENS heading is missing.
+SIZE
+4
+1,1,2
+INEQUALITIES
+1,2,>,1,3

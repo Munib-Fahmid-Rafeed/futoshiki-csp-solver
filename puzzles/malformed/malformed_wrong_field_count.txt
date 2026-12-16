@@ -1,0 +1,7 @@
+# Malformed: GIVENS record has only two fields and an INEQUALITIES record has four.
+SIZE
+4
+GIVENS
+1,1
+INEQUALITIES
+1,2,>,1

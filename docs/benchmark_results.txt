@@ -1,0 +1,54 @@
+Machine: Windows-11-10.0.26200-SP0 | Python 3.14.8 | time-out 60 s
+Puzzle                           Solver                       Status        Nodes visited  Runtime (s)  Independent check
+-----------------------------------------------------------------------------------------------------------------------------
+futoshiki_4x4_easy.txt           Basic Backtracking           Solved                  106     0.000165  VALID
+futoshiki_4x4_easy.txt           AC-3 Enhanced Backtracking   Solved                   12     0.000849  VALID
+futoshiki_4x4_hard.txt           Basic Backtracking           Solved                  748     0.000670  VALID
+futoshiki_4x4_hard.txt           AC-3 Enhanced Backtracking   Solved                   16     0.001246  VALID
+futoshiki_5x5_easy.txt           Basic Backtracking           Solved                  152     0.000262  VALID
+futoshiki_5x5_easy.txt           AC-3 Enhanced Backtracking   Solved                   20     0.002506  VALID
+futoshiki_5x5_hard.txt           Basic Backtracking           Solved               15,932     0.016581  VALID
+futoshiki_5x5_hard.txt           AC-3 Enhanced Backtracking   Solved                   36     0.003962  VALID
+futoshiki_6x6_easy.txt           Basic Backtracking           Solved                  122     0.000223  VALID
+futoshiki_6x6_easy.txt           AC-3 Enhanced Backtracking   Solved                   25     0.002541  VALID
+futoshiki_6x6_hard.txt           Basic Backtracking           Solved               49,785     0.051224  VALID
+futoshiki_6x6_hard.txt           AC-3 Enhanced Backtracking   Solved                   97     0.016138  VALID
+futoshiki_7x7_easy.txt           Basic Backtracking           Solved                  242     0.000447  VALID
+futoshiki_7x7_easy.txt           AC-3 Enhanced Backtracking   Solved                   28     0.003863  VALID
+futoshiki_7x7_hard.txt           Basic Backtracking           Solved           14,805,039    55.236443  VALID
+futoshiki_7x7_hard.txt           AC-3 Enhanced Backtracking   Solved                  226     0.156154  VALID
+futoshiki_8x8_easy.txt           Basic Backtracking           Solved               21,308     0.101506  VALID
+futoshiki_8x8_easy.txt           AC-3 Enhanced Backtracking   Solved                   46     0.036465  VALID
+futoshiki_8x8_hard.txt           Basic Backtracking           Time out         11,671,573    60.000053  n/a (no grid returned)
+futoshiki_8x8_hard.txt           AC-3 Enhanced Backtracking   Solved                9,702     9.926492  VALID
+futoshiki_9x9_easy.txt           Basic Backtracking           Solved                6,575     0.043242  VALID
+futoshiki_9x9_easy.txt           AC-3 Enhanced Backtracking   Solved                   50     0.034852  VALID
+futoshiki_9x9_hard.txt           Basic Backtracking           Time out          9,891,529    60.000056  n/a (no grid returned)
+futoshiki_9x9_hard.txt           AC-3 Enhanced Backtracking   Solved                6,481     6.690957  VALID
+malformed_duplicate_clue.txt     (parser)                     Invalid                   -            -  rejected safely: 1 problem(s)
+                                  - Line 8: the pair (2,3) and (2,2) already has a clue (line 7).
+malformed_duplicate_given.txt    (parser)                     Invalid                   -            -  rejected safely: 1 problem(s)
+                                  - Line 6: value 3 at (2,4) duplicates the given at (2,1) in the same row (line 5).
+malformed_many_errors.txt        (parser)                     Invalid                   -            -  rejected safely: 5 problem(s)
+                                  - Line 5: value 'x' is not a valid integer.
+                                  - Line 6: row 6 is out of range. It must be between 1 and 5.
+                                  - Line 8: cell (2,2) is given more than once (first on line 7).
+                                  - Line 10: invalid operator '='. Only '<' and '>' are allowed.
+                                  - Line 11: cells (1,1) and (2,2) are not horizontally or vertically adjacent.
+malformed_missing_section.txt    (parser)                     Invalid                   -            -  rejected safely: 3 problem(s)
+                                  - Line 5: found section 'INEQUALITIES' but expected 'GIVENS'. Sections must appear in the order SIZE, GIVENS, INEQUALITIES.
+                                  - Missing required section heading 'GIVENS'. A section may be empty, but its heading must still appear.
+                                  - Section 'SIZE' must contain exactly one integer, but it has 2 record(s).
+malformed_nonadjacent_clue.txt   (parser)                     Invalid                   -            -  rejected safely: 1 problem(s)
+                                  - Line 6: cells (1,1) and (3,1) are not horizontally or vertically adjacent.
+malformed_wrong_field_count.txt  (parser)                     Invalid                   -            -  rejected safely: 2 problem(s)
+                                  - Line 5: '1,1' has 2 field(s); expected 3 in the form row,column,value.
+                                  - Line 7: '1,2,>,1' has 4 field(s); expected 5 in the form row1,column1,operator,row2,column2.
+sample_4x4.txt                   Basic Backtracking           Solved                   77     0.000363  VALID
+sample_4x4.txt                   AC-3 Enhanced Backtracking   Solved                   14     0.003042  VALID
+unsolvable_5x5.txt               Basic Backtracking           No solution           5,830     0.023669  n/a (no grid returned)
+unsolvable_5x5.txt               AC-3 Enhanced Backtracking   No solution              11     0.007642  n/a (no grid returned)
+unsolvable_6x6.txt               Basic Backtracking           No solution             198     0.001511  n/a (no grid returned)
+unsolvable_6x6.txt               AC-3 Enhanced Backtracking   No solution               0     0.005504  n/a (no grid returned)
+unsolvable_7x7.txt               Basic Backtracking           No solution      10,012,814    24.001425  n/a (no grid returned)
+unsolvable_7x7.txt               AC-3 Enhanced Backtracking   No solution             272     0.067902  n/a (no grid returned)
